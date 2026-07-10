@@ -1,0 +1,323 @@
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+    /* @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap'); */
+    @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.container{
+    max-width: 1200px;
+    width: 100% ;
+    margin: 0px auto;
+    margin-bottom: 5px;
+    padding: 0 20px;
+}
+
+.header-topo{
+    background-color: black;
+    height: 25px;   
+}
+
+.header-topo ul{
+    display: flex;
+    gap: 15px;
+    justify-content:right;
+    font-family: "Montserrat", sans-serif;
+    color: azure;
+    padding: 5px;
+    font-size: 11px;
+    margin: 0px 100px;
+}
+
+header .container-top{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 0px 100px;
+    
+
+    font-weight: 300;
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+a, a:link, a:visited, a:active {
+  color: black;
+}
+
+.container-hero{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: black;   
+    height: 250px;
+}
+
+.container-text-banner{
+    display: flex;
+    flex-direction: column;
+    padding: 0px 100px;
+    gap: 15px;
+    width: 50%;
+
+    font-family: "Cormorant Garamond", serif;
+    font-weight: 300;
+    font-optical-sizing:auto;
+    font-size: 14px;
+    color: aliceblue;   
+}
+
+#menu-topo{
+    display: flex;
+    gap: 15px;
+    justify-content: right;
+    width: 65%;
+    font-weight: 600;
+}
+
+#menu-topo ul, #menu-topo ul li a{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    text-decoration: none;
+}
+
+#menu-topo ul li a:hover{
+    color:rgb(195, 138, 13);
+    border-bottom:rgb(195, 138, 13) solid 1px;
+}
+
+#btn-topo{
+    background-color: rgb(195, 138, 13);
+    color: aliceblue;
+    padding: 6px;
+    border-radius: 2px;
+    width: 160px;
+    align-items: center;
+    justify-content: center;
+    font-weight: 300;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    gap: 5px;
+    text-decoration: none;
+}
+
+#btn-topo:hover{
+    background-color: rgb(236, 187, 80);
+    color: rgb(43, 42, 44);
+}
+
+#btn-hero{
+    background-color: rgb(195, 138, 13);
+    color: aliceblue;
+    padding: 6px;
+    border-radius: 2px;
+    width: 240px;
+    align-items: center;
+    justify-content: center;
+    font-weight: 300;
+    font-family: "Montserrat", sans-serif;
+    font-size: 13px;
+    gap: 5px;
+    text-decoration: none;
+}
+
+#btn-hero:hover{
+    background-color: rgb(236, 187, 80);
+    color: rgb(43, 42, 44);
+}
+
+span, .section-tag{
+    color: rgb(212, 160, 16);
+    
+}
+
+#servicos .container .section-tag{
+    width: 100%;
+    text-align: center;
+    padding: 5px;
+    
+}
+
+li{
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.card-content{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    /* padding-left: 5px; */
+    margin-left: 5px;
+    font-size: 12px;
+    line-height: 1.5;
+
+}
+
+.card{
+    display: flex;
+    margin-bottom: 2px;
+    padding-bottom: 5px;
+    width: 20%;
+
+}
+
+.cards{
+    display: flex;
+    font-size: 14px;
+    justify-content: center;
+    font-family: "Montserrat", sans-serif;
+}
+
+.linha-card-serv{
+    border-left: 1px solid rgba(176, 176, 184, 0.651);
+    height: 50px;
+    margin: 0 15px;
+}
+
+#sobre{
+    display: flex;
+    background-color: rgb(242, 240, 240);
+    padding-top:30px;
+}
+
+#sobre .container{
+    display: flex;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.sobre-nos{    
+    display: flex;
+    max-width: 55%;
+    justify-content: center;
+    align-items: stretch;
+    gap: 5px;
+}
+
+.sobre-nos img{
+    border-radius: 10px;
+    padding-right: 5px;
+}
+
+.sobre-texto .section-tag{
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.text-sobre-container{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 5px;
+}
+
+.text-sobre-container p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    text-align: justify;
+}
+
+.text-sobre-container a{
+    color: rgb(242, 240, 240);
+    font-family: "Montserrat", sans-serif;
+    font-size: 11px;
+    background-color:rgb(1, 1, 1);
+    width: 170px;
+    padding: 5px;
+    border-radius: 3px;
+    text-decoration: none;
+}
+
+.text-sobre-container a:hover{
+    background-color: rgb(58, 58, 58);
+    color: rgb(190, 190, 190);
+}
+
+.sobre-nos .sobre-texto{
+    font-family: "Cormorant Garamond", serif;
+    font-size: 14px;
+    padding-left: 20px;
+}
+
+.sobre-nos .sobre-texto .text-sobre-container h2{
+    font-weight: 800;
+    font-size: 28px;
+}
+
+.linha-sobre{
+    border-left: 1px solid rgba(176, 176, 184, 0.658);
+    height: 200px;
+    margin: 0 20px;
+}
+
+.nossos-valores{
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 30px;
+}
+
+.nossos-valores .section-tag{
+    font-family: "Montserrat", sans-serif;
+    font-size: 14px;
+}
+
+.card-sobre{
+    display: flex;
+    align-items: stretch;
+    width: 50%;
+    gap: 10px;
+}
+
+.grade{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+}
+
+.linha{
+    display: flex;
+    gap: 20px;
+}
+
+.card-sobre img{
+    margin-right: 5px;
+}
+
+.card-valores-content{
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+}
+
+#parceiros{
+    background-color: rgb(1, 1, 1);
+    
+}
+
+#parceiros .container{
+    display: flex;
+    justify-content: center;
+    gap: 100px;
+    color: aliceblue;
+    height: 5%;
+}
+
+footer p{
+    font-family: "Montserrat", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgb(212, 160, 16);;
+    text-align: center;
+}
